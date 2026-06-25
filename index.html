@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feliz Primer Mes ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#0d0d1f;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+color:white;
+}
+
+.estrellas{
+position:fixed;
+width:100%;
+height:100%;
+background-image:radial-gradient(white 1px, transparent 1px);
+background-size:35px 35px;
+opacity:.4;
+}
+
+.card{
+position:relative;
+z-index:2;
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(10px);
+padding:35px;
+border-radius:25px;
+max-width:360px;
+text-align:center;
+animation:aparecer 1.5s;
+}
+
+h1{
+font-size:30px;
+margin-bottom:20px;
+color:#ffd6e7;
+}
+
+p{
+font-size:18px;
+line-height:1.6;
+margin-bottom:30px;
+}
+
+button{
+background:#ff4f87;
+color:white;
+border:none;
+padding:15px 30px;
+font-size:18px;
+border-radius:40px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+@keyframes aparecer{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="estrellas"></div>
+
+<div class="card">
+
+<h1>Para mi amor ❤️</h1>
+
+<p>
+Antes de seguir...<br><br>
+Quiero que sepas que cada palabra, cada detalle y cada momento de esta pequeña sorpresa lo hice con todo mi corazón, pensando únicamente en vos.
+<br><br>
+Gracias por hacerme tan feliz. Feliz primer mes, mi amor. ❤️
+</p>
+
+<button onclick="alert('💌 Continuará... esta es solo la primera puerta de tu sorpresa ❤️')">
+Abrir mi sorpresa 💌
+</button>
+
+</div>
+
+</body>
+</html>
